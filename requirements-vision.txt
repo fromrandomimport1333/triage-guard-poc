@@ -1,0 +1,8 @@
+# TRIAGE-GUARD Computer Vision module (src/vision)
+# Tested on Ubuntu 24.04, Python 3.12.3 with: opencv 5.0.0 (headless build in the test sandbox), mediapipe 0.10.33, numpy 2.5.4, pytest 9.2.0
+# Install opencv-python (with preview window support). Do NOT install it together with
+# opencv-python-headless: the two conflict and the preview window (imshow) stops working.
+opencv-python
+mediapipe
+numpy
+pytest
