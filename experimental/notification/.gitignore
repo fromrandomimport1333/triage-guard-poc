@@ -1,0 +1,11 @@
+# Keys and certificates must never be committed (they live in ~/.triage-guard/certs).
+*.key
+*.pem
+*.crt
+*.csr
+*.srl
+# Local runtime state
+*.sqlite
+*.sqlite-*
+*.jsonl
+__pycache__/

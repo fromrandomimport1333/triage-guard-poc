@@ -1,0 +1,5 @@
+# Emergency notification module (experimental/notification)
+paho-mqtt==2.2.0
+# tests
+pytest>=8.0
+# system tools (not pip): mosquitto >= 2.0, openssl
